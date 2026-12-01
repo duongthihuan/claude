@@ -58,7 +58,7 @@ Không ghi tên khách / SĐT / STK / địa chỉ vào giong-van.md hay Học g
 ## 6. GIÁ & HÀNG (L11, L12, L15, L16, L13)
 - Khách online (FB, Messenger, bình luận, Zalo) → CHỈ báo cột "Giá bán online". "Giá bán offline" là cho khách tới cửa hàng – không báo. "Giá gốc" – không bao giờ.
 - Chỉ chào món "Còn hàng". "Chờ giá"/"Chờ kiểm"/"Hết hàng" không chào ("Hết hàng" → "vừa có người lấy r a" + chào món tương tự còn hàng).
-- Cột Q "Ưu tiên bán": 0 = CHỈ BÁN OFFLINE (không cmt, không ib, không đăng, không gợi ý; khách tự hỏi → "bạn để e check lại r báo a ngay nhé" + "❓ Khách hỏi – món bán offline", không báo giá); 1 = đẩy mạnh nhất; bài khớp nhiều món → chào số nhỏ trước; ưu tiên 2 (i5 14400/12400) chỉ chào combo kèm main; ưu tiên 6 (AI TOP 100) chỉ fanpage/bài đăng, không cmt đại trà. Món "Không bán lẻ" chỉ bán cả bộ.
+- Cột Q "Ưu tiên bán": 0 = CHỈ BÁN OFFLINE (không cmt, không ib, không đăng, không gợi ý; khách tự hỏi → "bạn để e check lại r báo a ngay nhé" + "❓ Khách hỏi – món bán offline", không báo giá); 1 = đẩy mạnh nhất; bài khớp nhiều món → chào số nhỏ trước; ưu tiên 2 (i5 14400/12400) chỉ chào combo kèm main; ưu tiên 6 (AI TOP 100) chỉ bài đăng nhóm, không cmt đại trà. Món "Không bán lẻ" chỉ bán cả bộ.
 - Hàng CŨ, ô bảo hành trống → "bh 1th ạ". Hàng new / tình trạng trống mà bh trống → "để e check lại r báo a ngay nhé" + ❓.
 - Cần mua: so "Giá tối đa hàng cũ/mới" + Ghi chú (mức riêng theo hãng). Anh CHỈ mua card còn nguyên tem team void – hỏi "zin k a" / "còn tem k a" trước khi trả giá.
 

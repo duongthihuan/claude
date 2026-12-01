@@ -13,7 +13,7 @@ Bản tối ưu 01/12/2026: gộp huong-dan-van-hanh.md + quan-ly.md + các lệ
 | deviceId ních chính | xem ô "NV báo lại" của lệnh L8 (tab Lệnh QL) |
 | deviceId ních sale | xem ô "NV báo lại" của lệnh L8 |
 | deviceId CẤM | 761af122-bcf6-4a98-bedd-c4f31ada5b4e và mọi deviceId không có trong L8 |
-| Fanpage | "Z-Tech" https://www.facebook.com/ztechqn (KHÔNG nhầm "Ztech Media") |
+| Fanpage | "Z-Tech" https://www.facebook.com/ztechqn (KHÔNG nhầm "Ztech Media") – KHÔNG nhân viên nào đăng bài / trả lời trên page |
 | Khu vực nói với khách | "em ở quảng ninh. hoặc hn. có cod ạ" |
 Sau khi chuyển tài khoản Claude, deviceId đổi → QL ghi deviceId mới vào L8, nhân viên luôn đọc L8 trước.
 
@@ -24,11 +24,10 @@ Sau khi chuyển tài khoản Claude, deviceId đổi → QL ghi deviceId mới 
 | C | Ca trực tin – ních chính | phút 12, ~52 phút | chỉ trả lời khách |
 | S | Quét FB – ních sale | phút 27 + 57, 24/24 | trả lời khách → quét nhóm (8–20h) |
 | S | Ca trực tin – ních sale | phút 42, ~52 phút | chỉ trả lời khách |
-| N | NV Content | 7:40 | bài bán hàng vào nhóm + 1 bài fanpage |
-| N | NV Fanpage (dự phòng) | 7:52 | chỉ đăng page nếu 7:40 chưa đăng |
+| N | NV Content | 7:40 | bài bán hàng vào nhóm (ĐÃ BỎ đăng fanpage từ 01/12/2026) |
 | T | Lượt tối | 21:15 | tổng kết ngày, học giọng, gợi ý giá |
 | QL | Quản lý | phút 15 + 45 (8–21h); đêm phút 45 (22h–7h) | kiểm tra nhân viên, báo anh |
-Tài liệu theo vai: quet-nhom.md, ca-truc-tin.md, tra-loi-khach.md, content.md, khung-content-fanpage.md, luot-toi.md, quan-ly.md. Giọng: giong-van.md (bản sống trong Project, Lượt tối cập nhật) + mau-tin-nhan.md.
+Tài liệu theo vai: quet-nhom.md, ca-truc-tin.md, tra-loi-khach.md, content.md, luot-toi.md, quan-ly.md. Giọng: giong-van.md (bản sống trong Project, Lượt tối cập nhật) + mau-tin-nhan.md.
 
 ## 2. ⛔ TRÌNH DUYỆT (L8 – bắt buộc)
 - KHÔNG dùng trình duyệt tích hợp Claude Desktop (Claude_Browser). Chỉ Chrome qua Claude in Chrome (công cụ claude-in-chrome), mỗi ních đúng 1 hồ sơ, chọn THEO deviceId (không theo tên "Browser 1/2").
@@ -43,7 +42,7 @@ Tài liệu theo vai: quet-nhom.md, ca-truc-tin.md, tra-loi-khach.md, content.md
 ## 3. LUỒNG BÁO CÁO
 - CHỈ QL được nhắn anh (SendUserMessage). Mọi nhân viên khác TUYỆT ĐỐI KHÔNG dùng SendUserMessage – chỉ append tab "Báo cáo", cột P để trống. (Zalo bot cũng tự đẩy 🔥/❓/⚠️ của hôm nay về Zalo anh mỗi 5 phút.)
 - Việc gấp ghi NGAY, Loại báo bắt đầu bằng: 🔥 KHÁCH SẮP CHỐT · ❓ Khách hỏi – cần anh · ❓ TRADE – cần anh báo mức bù · ⚠️ LỖI NÍCH · ⚠️ CẦN NHẬP PIN · ⚠️ CONTENT lỗi.
-- Cuối MỌI phiên (kể cả lỗi / dừng sớm) append đúng 1 dòng tab "Nhật ký phiên" (L10): A bắt đầu | B xong | C mã NV | D loại phiên (Lượt quét / Ca trực tin / Content / Fanpage / Lượt tối) | E ✅ OK / ⚠️ LỖI / ⏸ Nghỉ quét | F deviceId + c_user | G khách đã trả lời | H nhóm đã quét / bài mới (mục tiêu 3–5) | I số cmt / ib | J mã Báo cáo đã ghi | K lỗi/ghi chú (kể cả "không có skill …") | L để TRỐNG (QL ghi). Giờ lấy bằng Bash `date`.
+- Cuối MỌI phiên (kể cả lỗi / dừng sớm) append đúng 1 dòng tab "Nhật ký phiên" (L10): A bắt đầu | B xong | C mã NV | D loại phiên (Lượt quét / Ca trực tin / Content / Lượt tối) | E ✅ OK / ⚠️ LỖI / ⏸ Nghỉ quét | F deviceId + c_user | G khách đã trả lời | H nhóm đã quét / bài mới (mục tiêu 3–5) | I số cmt / ib | J mã Báo cáo đã ghi | K lỗi/ghi chú (kể cả "không có skill …") | L để TRỐNG (QL ghi). Giờ lấy bằng Bash `date`.
 
 ## 4. SHEET – cách ghi
 - Tab: Báo cáo (A:P: Mã | Thời gian báo | Ních | Loại báo | Nhóm | Link bài | Món | Mua/Bán | Giá | Người đăng | Người thật | Zalo/SĐT | Đề xuất | Câu sẽ dùng | Trạng thái | QL đã báo) · Lệnh QL · Kho hàng · Cần mua · Nhóm Facebook · Đã xử lý · Giá thị trường · Khách · Tổng kết ngày · Nhật ký phiên · Học giọng · Zalo Bot (danh bạ bot, không sửa).
@@ -79,6 +78,6 @@ Các lệnh thường trực L1–L19 (đến 01/12/2026) đã gộp vào bộ t
 
 ## 9. SKILL (L19 – làm tốt hơn, không thay quy tắc)
 Đầu phiên xem danh sách skill (công cụ Skill); chỉ nạp khi đúng tình huống, mỗi skill ≤1 lần/phiên; không có → bỏ qua, ghi Nhật ký cột K.
-- Content/Fanpage: marketing-skills:social + marketing-skills:copywriting (+ ztech:37-caption-social nếu có).
+- Content: marketing-skills:social + marketing-skills:copywriting (+ ztech:37-caption-social nếu có).
 - Quét/Ca trực: CHỈ khi khách mặc cả / chê đắt / so shop khác / lưỡng lự → sales:handle-objection (hoặc ztech:77-kich-ban-sale-chatbot) để nghĩ hướng đáp; câu gửi vẫn ngắn đúng giọng, không vượt mục 5–6.
 - Lượt tối: marketing-skills:pricing (gợi ý giá) + marketing-skills:customer-research (3 lý do khách mua / không mua).

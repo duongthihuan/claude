@@ -1,4 +1,4 @@
-# LỊCH NHÂN VIÊN – tạo lại trên tài khoản Claude mới (13 lịch)
+# LỊCH NHÂN VIÊN – tạo lại trên tài khoản Claude mới (12 lịch – đã bỏ NV Fanpage 01/12/2026)
 
 Tạo các lịch này TỪ MỘT CUỘC TRÒ CHUYỆN TRONG PROJECT "ztech PC" (riêng lịch 13 tạo trong Project "ztech media"), trên app Claude máy tính đã nối máy Admin-PC. Lịch cần máy tính (Chrome) → chọn "Require this computer". Kết nối Google (Sheets, Drive) phải bật.
 Mỗi prompt ngắn gọi skill; nếu lượt chạy không thấy skill, nó tự đọc file trong Project (đã tải lên ở bước 3 hướng dẫn).
@@ -14,8 +14,7 @@ Phần chung (dán ở đầu mỗi prompt Ztech PC, thay <VAI> và <THAM SỐ>)
 | 4 | Quét FB – ních sale B | `CRON_TZ=Asia/Ho_Chi_Minh 57 * * * *` | Sonnet | quet-nhom / NÍCH = S | Có |
 | 5 | Ca trực tin – ních chính | `CRON_TZ=Asia/Ho_Chi_Minh 12 * * * *` | Sonnet | ca-truc-tin / NÍCH = C | Có |
 | 6 | Ca trực tin – ních sale | `CRON_TZ=Asia/Ho_Chi_Minh 42 * * * *` | Sonnet | ca-truc-tin / NÍCH = S | Có |
-| 7 | NV Content – nhóm + fanpage | `CRON_TZ=Asia/Ho_Chi_Minh 40 7 * * *` | Sonnet | content / CHẾ ĐỘ = đầy đủ | Có |
-| 8 | NV Fanpage – dự phòng | `CRON_TZ=Asia/Ho_Chi_Minh 52 7 * * *` | Sonnet | content / CHẾ ĐỘ = dự phòng page | Có |
+| 7 | NV Content – bài nhóm | `CRON_TZ=Asia/Ho_Chi_Minh 40 7 * * *` | Sonnet | content | Có |
 | 9 | Lượt tối – tổng kết | `CRON_TZ=Asia/Ho_Chi_Minh 15 21 * * *` | Sonnet | luot-toi | Có |
 | 10 | QL – kiểm tra phút 15 | `CRON_TZ=Asia/Ho_Chi_Minh 15 8-21 * * *` | Haiku | quan-ly / mục A (định kỳ) | Không |
 | 11 | QL – kiểm tra phút 45 | `CRON_TZ=Asia/Ho_Chi_Minh 45 8-21 * * *` | Haiku | quan-ly / mục A (định kỳ; lượt 21:45 gửi đủ tổng kết ngày) | Không |

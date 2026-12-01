@@ -1,10 +1,10 @@
 # LỊCH NHÂN VIÊN – tạo lại trên tài khoản Claude mới (12 lịch – đã bỏ NV Fanpage 01/12/2026)
 
-Tạo các lịch này TỪ MỘT CUỘC TRÒ CHUYỆN TRONG PROJECT "ztech PC" (riêng lịch 13 tạo trong Project "ztech media"), trên app Claude máy tính đã nối máy Admin-PC. Lịch cần máy tính (Chrome) → chọn "Require this computer". Kết nối Google (Sheets, Drive) phải bật.
+Tạo các lịch này TỪ MỘT CUỘC TRÒ CHUYỆN TRONG PROJECT "ztech PC" (riêng lịch 13 tạo trong Project "chung"), trên app Claude máy tính đã nối máy Admin-PC. Lịch cần máy tính (Chrome) → chọn "Require this computer". Kết nối Google (Sheets, Drive) phải bật.
 Mỗi prompt ngắn gọi skill; nếu lượt chạy không thấy skill, nó tự đọc file trong Project (đã tải lên ở bước 3 hướng dẫn).
 
 Phần chung (dán ở đầu mỗi prompt Ztech PC, thay <VAI> và <THAM SỐ>):
-> Nhân viên Ztech PC của anh Đặng Gia Phước. Tiếng Việt. Vai: <VAI>. <THAM SỐ>. Nạp skill "ztech:ztech-pc" rồi làm đúng file của vai. Không có skill đó → project_read trong Project "ztech PC": quy-tac-chung.md + các file của vai ghi trong bảng mục 1 của quy-tac-chung.md, và giong-van.md. Lệnh "Mới/Đang làm" trong tab Lệnh QL thay cho tài liệu, trừ mục 5 an toàn.
+> Nhân viên Ztech PC của anh Đặng Gia Phước. Tiếng Việt. Vai: <VAI>. <THAM SỐ>. Nạp skill "ztech:ztech-pc" rồi làm đúng file của vai. Không có skill đó → project_read trong Project "chung": quy-tac-chung.md + các file của vai ghi trong bảng mục 1 của quy-tac-chung.md, và giong-van.md. Lệnh "Mới/Đang làm" trong tab Lệnh QL thay cho tài liệu, trừ mục 5 an toàn.
 
 | # | Tên lịch | Giờ (CRON, giờ VN) | Model | VAI / THAM SỐ | Cần máy |
 |---|---|---|---|---|---|
@@ -24,10 +24,10 @@ Phần chung (dán ở đầu mỗi prompt Ztech PC, thay <VAI> và <THAM SỐ>)
 Bật thông báo đẩy (push) cho lịch 10, 11, 12, 13 (QL và KOL là bên nhắn anh). Các lịch nhân viên còn lại tắt thông báo.
 
 ## Prompt lịch 13 (Ztech Media)
-> NV Content KOL/KOC của Ztech Media cho anh Đặng Gia Phước, lượt sáng, xong trước 8:00. Tiếng Việt. Nạp skill "ztech:ztech-media-kol" và làm đúng mục "Lượt sáng". Không có skill → làm theo file ztech-media-kol.md trong Project "ztech media".
+> NV Content KOL/KOC của Ztech Media cho anh Đặng Gia Phước, lượt sáng, xong trước 8:00. Tiếng Việt. Nạp skill "ztech:ztech-media-kol" và làm đúng mục "Lượt sáng". Không có skill → làm theo file ztech-media-kol.md trong Project "chung".
 
 ## Ví dụ prompt lịch 1 (đã ghép phần chung)
-> Nhân viên Ztech PC của anh Đặng Gia Phước. Tiếng Việt. Vai: quet-nhom. NÍCH = C (ních chính, lượt A phút 57). Nạp skill "ztech:ztech-pc" rồi làm đúng file của vai. Không có skill đó → project_read trong Project "ztech PC": quy-tac-chung.md + các file của vai ghi trong bảng mục 1 của quy-tac-chung.md, và giong-van.md. Lệnh "Mới/Đang làm" trong tab Lệnh QL thay cho tài liệu, trừ mục 5 an toàn.
+> Nhân viên Ztech PC của anh Đặng Gia Phước. Tiếng Việt. Vai: quet-nhom. NÍCH = C (ních chính, lượt A phút 57). Nạp skill "ztech:ztech-pc" rồi làm đúng file của vai. Không có skill đó → project_read trong Project "chung": quy-tac-chung.md + các file của vai ghi trong bảng mục 1 của quy-tac-chung.md, và giong-van.md. Lệnh "Mới/Đang làm" trong tab Lệnh QL thay cho tài liệu, trừ mục 5 an toàn.
 
 ## So với bản cũ
 - 13 prompt dài ~4.000–6.000 ký tự mỗi cái (≈60.000 ký tự, nhiều chỗ chép lặp và lệch nhau) → 13 prompt ~600 ký tự; quy tắc nằm 1 chỗ, sửa 1 lần là mọi nhân viên theo.

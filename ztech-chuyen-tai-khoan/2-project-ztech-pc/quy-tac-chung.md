@@ -6,7 +6,7 @@ Bản tối ưu 01/12/2026: gộp huong-dan-van-hanh.md + quan-ly.md + các lệ
 | Mục | Giá trị |
 |---|---|
 | Chủ | anh Đặng Gia Phước (Z-Tech, Quảng Ninh) |
-| Sheet chính | "Danh sách mặt hàng - săn khách FB" – ID 1bzKHvTGprorTySBtVIksByn4ezopuTAKlmG8kJ6dq9U |
+| Sheet chính | "Ztech PC - Danh sách mặt hàng (bản của tôi)" (bản sao riêng 01/12/2026; Kho hàng lấy từ sheet cũ) – ID 1k2P9qzYlaE2O0NWWQXNkeV7V01omjyPm9uy4wlUYpNk |
 | Sheet lãi lỗ | "Lãi lỗ Z-Tech – theo ngày & tháng" – ID 13Olr3Z6txJz0PcUdwlQd_cw-mrJIxWaVTCjVXjOkpP4 |
 | Ních chính (mã C) | "<TÊN NÍCH CHÍNH MỚI>" – ID FB <ĐIỀN ID FB MỚI> – Chrome hồ sơ "fb chính-claude" |
 | Ních sale (mã S) | "<TÊN NÍCH SALE MỚI>" – ID FB <ĐIỀN ID FB MỚI> – Chrome hồ sơ "fb phụ- claude" |
